@@ -1,0 +1,9 @@
+SPEC.md
+test/
+node_modules/
+.vercel/
+README.md
+LICENSE
+docs/
+.git/
+.gitignore

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="Segoe UI, Roboto, Arial, sans-serif">
+  <rect width="960" height="540" fill="#0b0b0f"/>
+  <text x="80" y="92" fill="#ffffff" font-size="34" font-weight="700">Дюна</text>
+  <text x="80" y="124" fill="#8a8a96" font-size="18">Выберите озвучку</text>
+
+  <text x="80" y="180" fill="#e6b450" font-size="15" font-weight="700" letter-spacing="2">РЕКОМЕНДУЕМЫЕ</text>
+
+  <rect x="70" y="196" width="820" height="70" rx="14" fill="#ffffff"/>
+  <text x="100" y="230" fill="#000000" font-size="24" font-weight="700">Официальный дубляж (Пифагор) · Full HD</text>
+  <text x="100" y="254" fill="#3a3a44" font-size="16">20,1 ГБ · быстро загрузится</text>
+  <rect x="728" y="216" width="140" height="30" rx="15" fill="#e6b450"/>
+  <text x="798" y="237" fill="#000000" font-size="15" font-weight="700" text-anchor="middle">Лучший выбор</text>
+
+  <rect x="70" y="278" width="820" height="62" rx="14" fill="#1a1a22"/>
+  <text x="100" y="308" fill="#ffffff" font-size="22">Официальный дубляж (iTunes) · 4K</text>
+  <text x="100" y="330" fill="#8a8a96" font-size="15">48,3 ГБ</text>
+
+  <rect x="70" y="352" width="820" height="62" rx="14" fill="#1a1a22"/>
+  <text x="100" y="382" fill="#ffffff" font-size="22">Многоголосый (HDRezka Studio) · Full HD</text>
+  <text x="100" y="404" fill="#8a8a96" font-size="15">14,2 ГБ · быстро загрузится</text>
+
+  <text x="80" y="456" fill="#8a8a96" font-size="15" font-weight="700" letter-spacing="2">ДРУГИЕ ОЗВУЧКИ</text>
+  <rect x="70" y="470" width="820" height="50" rx="14" fill="#14141a"/>
+  <text x="100" y="502" fill="#c8c8d0" font-size="20">Одноголосый · Full HD</text>
+</svg>
