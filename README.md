@@ -5,6 +5,8 @@
 **Плагин для [Lampa](https://github.com/yumata/lampa): фильм начинается с одного нажатия.**<br>
 Сделан для бабушек и дедушек, которым не нужны раздачи, трекеры и форматы. Им нужно просто кино.
 
+![Lampa](https://img.shields.io/badge/Lampa-plugin-e6b450?style=flat-square) ![TorrServer](https://img.shields.io/badge/TorrServer-required-2b2b36?style=flat-square) ![Smart TV](https://img.shields.io/badge/Android%20TV%20%C2%B7%20webOS-ES5-2b2b36?style=flat-square) ![License MIT](https://img.shields.io/badge/license-MIT-2b2b36?style=flat-square)
+
 [Русский](#-русский) · [English](#-english)
 
 <img src="docs/preview.svg" width="720" alt="Экран выбора озвучки">
