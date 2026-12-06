@@ -996,8 +996,14 @@
                 L().Controller.collectionSet(el);
                 L().Controller.collectionFocus(el.find('.onebtn-overlay__sel')[0], el);
             },
-            enter: function(){ if(flow && flow.errorShown) cancel(); },
-            back: function(){ cancel(); }
+            enter: function(){
+                if(!flow) return releaseRemote();
+                if(flow.errorShown) cancel();
+            },
+            back: function(){
+                if(!flow) return releaseRemote();
+                cancel();
+            }
         });
 
         return el;
@@ -1017,6 +1023,14 @@
 
     function overlayRemove(){
         $('.onebtn-overlay').remove();
+    }
+
+    // give the remote back to Lampa if it is still held by the (removed) wait overlay
+    function releaseRemote(){
+        overlayRemove();
+        try{
+            if(L().Controller.enabled().name == 'onebtn_wait') L().Controller.toggle('content');
+        }catch(e){}
     }
 
     function renderEta(F){
@@ -1197,6 +1211,12 @@
         F.hash = null; // torrent must stay alive now
 
         finish();
+
+        // hand the remote back to Lampa before starting playback:
+        // the built-in player takes it over itself, but an external Android player
+        // (Just Player, VLC...) never calls Player.callback, so without this the
+        // remote stays on the removed overlay and Lampa ignores every key
+        releaseRemote();
 
         L().Player.play(el);
         L().Player.playlist(list);
